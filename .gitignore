@@ -1,0 +1,25 @@
+# Ignore dataset files
+*.csv
+*.zip
+*.json
+*.pickle
+*.pkl
+
+# Ignore Kaggle API credentials
+kaggle.json
+/.kaggle/
+
+# Ignore Jupyter notebook checkpoints
+.ipynb_checkpoints/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environment folders
+venv/
+env/
+.venv/
+
+# Ignore large output files
+*.log
